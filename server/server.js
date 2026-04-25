@@ -18,7 +18,7 @@ const { stripeWebHooks } = require("./controllers/orderController");
 const app = express();
 const PORT = process.env.PORT || 4000;
 
-const allowedOrigins = ["http://localhost:5173", process.env.FRONTEND_URL];
+const allowedOrigins = ["http://localhost:5173","https://freshcart-two-lemon.vercel.app", process.env.FRONTEND_URL];
 
 app.post("/stripe", express.raw({ type: "application/json" }), stripeWebHooks);
 
